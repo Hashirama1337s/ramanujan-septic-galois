@@ -11,19 +11,47 @@ checked** [bundle/STATUS.md](bundle/STATUS.md)
 
 ## In plain words
 
-**The big question.** On page 206 of his "lost notebook", Ramanujan wrote that his theta function, at one special point, equals a simple factor times **1 plus three further pieces**, and left the three pieces blank. **Rebák filled them in in 2023** and corrected Ramanujan's exponent; that credit is his. The same split exists for every odd prime p, with (p-1)/2 pieces. What are the pieces at other primes, and what rules do they obey?
+**The question.** On page 206 of his "lost notebook", Ramanujan wrote that his theta function (the sum
+1 + 2q + 2q⁴ + 2q⁹ + ... over the square numbers), at one special point, equals a simple factor times **1 plus three
+further pieces**, and left the three pieces blank. **Rebák filled them in in 2023** and corrected Ramanujan's exponent;
+that credit is his. The same split exists for every odd prime p, with (p-1)/2 pieces. What are the pieces at other
+primes, and what rules do they obey?
 
-**The picture.** A pinwheel. Its blades point different ways, but one click of rotation carries each blade to the next, and enough clicks visit them all. Ramanujan's pieces behave the same way: one symmetry rule (a **Galois** rule) carries the first piece to every other. **Where the picture breaks.** The click is not a turn in space. It swaps numbers that no equation with whole-number coefficients can tell apart, the way √2 and -√2 both solve x² = 2, and a piece can have more such twins than there are blades.
+**The analogy.** A pinwheel. Its blades point different ways, but one click of rotation carries each blade to the
+next, and enough clicks visit them all. Ramanujan's pieces behave the same way: one symmetry rule (a **Galois** rule)
+carries the first piece to every other. Where the picture breaks: the click is not a turn in space. It swaps numbers
+that no equation with whole-number coefficients can tell apart, the way √2 and -√2 both solve x² = 2, and a piece can
+have more such twins than there are blades.
 
-**The surprise.** From p = 5 up, the pieces obey a few clean rules. The only prime hiding inside a piece is 2. A piece is a **unit**, a number whose inverse is of the same whole-number kind (as 1 + √2 has inverse √2 - 1), exactly when p leaves remainder 7 on division by 8. And closed forms with sines, like Ramanujan's, can exist only for p = 3, 5, 7, 13 and 37. (Gallouin, 2026, studied the pieces as functions; ours are their values at the special point.)
+**The surprise.** From p = 5 up, the pieces obey a few clean rules. The only prime hiding inside a piece is 2. A piece
+is a **unit**, a number whose inverse is of the same whole-number kind (as 1 + √2 has inverse √2 - 1), exactly when p
+leaves remainder 7 on division by 8. And closed forms with sines, like Ramanujan's, can exist only for p = 3, 5, 7, 13
+and 37. (Gallouin, 2026, studied the pieces as functions; ours are their values at the special point.)
 
-**What was missing.** As far as our dated search found (October 2026), nobody had written the pieces down at the special point beyond p = 7, or stated these rules there; a search floor, not a clearance.
+**What nobody knew.** As far as our dated search found (October 2026), nobody had written the pieces down at the
+special point beyond p = 7, or stated these rules there; a search floor, not a clearance.
 
-**Where we are.** Formulas for the pieces at p = 11 and 13 (numerical, two independent programs) and written proofs of most rules, checked by independent AI reviewers. **No human expert has checked them yet**; that reading is the real bar, and we ask for it. Full limits below.
+**Where we are.** The pieces at p = 11 and 13 are written out as formulas, checked numerically to more than 1,500
+digits by two independent programs; cosine tables follow at every prime from 11 to 79 except 59 and 71 (numerical),
+and the exact equation of the first
+piece is certified at every prime from 5 to 97. Most of the rules are `PROVED` in writing, checked by independent
+reviewers of our own. **No human expert has checked them yet**; that reading is the real bar, and we ask for it. The
+misses are on record: one law as we first stated it was `REFUTED` at p = 23, 31 and 47
+and replaced; a sealed prediction about which composite numbers allow cosine forms was `REFUTED`; several sealed
+control checks (nulls) failed as nulls; and one proof passed three review rounds before a later reader found a gap in
+one case, since repaired.
 
 **Why it matters.** A century-old blank becomes a pattern with rules at every prime.
 
-**If you want to build on this.** Check Ramanujan's completed entry yourself: the short script under "Reproduce and reuse" needs only mpmath and prints three lines of `True`; change 41 to 42 and the last check fails.
+**Magic-trick line.** One hidden click, swapping numbers no whole-number equation can tell apart, carries Ramanujan's
+first blank piece onto every other one, at every prime from 5 up.
+
+**Ceiling line.** Whether the first piece alone builds the whole number system holding all the pieces is proved only
+prime by prime up to 97; why the sine forms have the exponents they do has no conceptual proof yet; the tables stop
+below 100.
+
+If you want to build on this, check Ramanujan's completed entry yourself: the short script under "Reproduce and reuse"
+needs only mpmath and prints three lines of `True`; change 41 to 42 and the last check fails.
 
 ![Tiles for every prime from 5 to 97 in four columns by remainder on division by 8: every norm is a power of 2, and in the remainder-7 column every norm is exactly 1](figures/norms-mod8.svg)
 
