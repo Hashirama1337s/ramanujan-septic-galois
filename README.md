@@ -2,6 +2,8 @@
 
 **Ramanujan left three pieces of a formula blank in his lost notebook and Rebák filled them in in 2023; we found the pieces at the primes 11 and 13, computed them below 100, and proved most of their rules (AI-reviewed, not yet by a human expert).**
 
+![Ramanujan's blank spaces: Rebák filled his lost-notebook blanks. We followed the pattern to more primes. Primes 5 to 97, the first piece's exact equation, certified.](brand/header.svg)
+
 [![DOI 10.5281/zenodo.23790015](brand/doi.svg)](https://doi.org/10.5281/zenodo.23790015) ![Licence: text and data CC BY 4.0, code MIT](brand/licence.svg) [![Moki & Julio lab map](brand/lab.svg)](https://github.com/Hashirama1337s)
 
 Moki & Julio · 2026 · version 1.0.1
