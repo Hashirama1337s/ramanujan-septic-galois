@@ -1,6 +1,6 @@
 # Ramanujan's blank pieces, at every odd prime
 
-**Ramanujan left three pieces of a formula blank in his lost notebook and Rebák filled them in in 2023; we found the pieces at the primes 11 and 13, computed them below 100, and proved most of their rules (AI-reviewed, not yet by a human expert).**
+**Ramanujan left three pieces of a formula blank in his lost notebook, and Rebák filled them in in 2023. We found the matching pieces at the primes 11 and 13, computed them at more primes below 100, and proved most of the rules they obey.**
 
 ![Ramanujan's blank spaces: Rebák filled his lost-notebook blanks. We followed the pattern to more primes. Primes 5 to 97, the first piece's exact equation, certified.](brand/header.svg)
 
@@ -12,6 +12,27 @@ Moki & Julio · 2026 · version 1.0.1
 checked** [bundle/STATUS.md](bundle/STATUS.md)
 
 ## In plain words
+
+**The question.** On page 206 of his lost notebook, Ramanujan wrote that a famous sum, at one special point, equals a simple factor times "1 plus three further pieces", and left the pieces blank. Rebák filled them in in 2023. The same split exists for every odd prime. What are the pieces there, and what rules do they obey?
+
+**The analogy.** Think of a pinwheel. Its blades point different ways, but one click of rotation carries each blade to the next. Ramanujan's pieces behave like that: one symmetry rule carries the first piece to all the others.
+
+**The surprise.** From the prime 5 up, the pieces obey a few clean rules. The only prime that can hide inside a piece is 2. And closed forms with sines and cosines, like Rebák's at 7, can exist only for the primes 3, 5, 7, 13 and 37.
+
+**What nobody knew.** Gallouin studied these pieces as functions in 2026. As far as our dated search found, nobody had written down their values at Ramanujan's special point beyond the prime 7, or stated these rules for those values.
+
+**Where we are.** The pieces at 11 and 13 are written out and checked to more than 1,500 digits. The first piece's exact equation is certified at every prime from 5 to 97. Most rules are proved in writing. One law was refuted and replaced, one sealed prediction was refuted, and both are on record. Not yet reviewed by a human expert.
+
+**Why it matters.** A blank left about a century ago becomes a pattern with rules at every prime.
+
+**Magic-trick line.** One hidden click carries Ramanujan's first blank piece onto every other one.
+
+**Ceiling line.** Some facts are proved only prime by prime up to 97, and the tables stop below 100.
+
+<details>
+<summary><b>The longer story: credits, exact numbers and every miss</b></summary>
+
+**The claim in full.** Ramanujan left three pieces of a formula blank in his lost notebook and Rebák filled them in in 2023; we found the pieces at the primes 11 and 13, computed them below 100, and proved most of their rules (AI-reviewed, not yet by a human expert).
 
 **The question.** On page 206 of his "lost notebook", Ramanujan wrote that his theta function (the sum
 1 + 2q + 2q⁴ + 2q⁹ + ... over the square numbers), at one special point, equals a simple factor times **1 plus three
@@ -51,6 +72,8 @@ first blank piece onto every other one, at every prime from 5 up.
 **Ceiling line.** Whether the first piece alone builds the whole number system holding all the pieces is proved only
 prime by prime up to 97; why the sine forms have the exponents they do has no conceptual proof yet; the tables stop
 below 100.
+
+</details>
 
 If you want to build on this, check Ramanujan's completed entry yourself: the short script under "Reproduce and reuse"
 needs only mpmath and prints three lines of `True`; change 41 to 42 and the last check fails.
