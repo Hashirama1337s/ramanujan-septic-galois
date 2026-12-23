@@ -48,7 +48,7 @@ to 97 are certified in ball arithmetic. Nothing here depends on the generalised 
 ## Status words and conditions used in this paper
 
 Every result carries one status word, used exactly as in our status list (§7.7; also the bundle's STATUS.md). "AI reviewer" means an
-independent AI model run as a hostile referee on the written proof; "implementation A/B" means two programs written independently
+independent AI model run as a strict referee on the written proof; "implementation A/B" means two programs written independently
 (B from a written specification, without seeing A's code or results).
 
 - **CLASSICAL**: follows from known theory, with a reference.
@@ -368,7 +368,7 @@ Q(cos 2π/13); b_1 + 10^{−300}) give no relation. Implementation B (blind, tri
 
 **Method A: lattice reduction (LLL), primes 11–79.** For each prime, find an integer relation between b_k and the basis
 P^i cos(2πj/N) (i < h for p ≡ 3 mod 4, i < h/2 for p ≡ 1 mod 4; basis size h(p−1)/2) at working precision W; accept it only if it
-holds to ≥ 0.9W at W + 400 (S1); rebuild (I_p) from the table alone (S2 ≥ 0.9W); require single ±1 changes to destroy it (S3); and
+holds to ≥ 0.9W at W + 400 (S1); rebuild (I_p) from the table alone (S2 ≥ 0.9W); require single ±1 changes to break it (S3); and
 require the wrong conductor (N ↔ 4p) to give no genuine relation (negative control). From p = 29 on, most primes used *Galois
 transport* (a sealed amendment): one lattice relation for b_1, every other piece matched to ≥ 0.9W as an explicit Galois image of
 b_1's expression. Every sealed bar and amendment was hashed before its runs.

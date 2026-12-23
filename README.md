@@ -174,7 +174,7 @@ the equation for b_1 has degree 12, 40-digit coefficients and constant term 2^78
 with P = 0.4164394342758640956... . Each b_k is a combination, with whole-number coefficients, of 15 numbers
 P^i·cos(2πj/11). To find those whole numbers, the pieces were computed to more than 1,500 digits and an integer-relation
 search picked out the coefficients. Then the formula was rebuilt from the table alone and compared with the direct value,
-a second program written separately found the identical table, and changing any single coefficient by 1 destroys the
+a second program written separately found the identical table, and changing any single coefficient by 1 breaks the
 match.
 
 ## Reproduce and reuse
